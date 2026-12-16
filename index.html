@@ -396,6 +396,7 @@ td{padding:10px 12px;vertical-align:middle}
   padding:20px;width:min(320px,90vw);margin:auto}
 .tx-dlg::backdrop{background:rgba(0,0,0,.55)}
 .tx-dlg h3{font-size:14px;margin-bottom:12px}
+.tx-dlg .tx-note{font-size:12px;color:var(--dim);margin:-4px 0 10px;line-height:1.6}
 .tx-dlg input{width:100%;background:var(--bg);border:1px solid var(--ln);color:var(--tx);font:inherit;
   font-size:12.5px;padding:8px 10px;border-radius:4px;outline:none;margin-bottom:8px}
 .tx-dlg input:focus{border-color:var(--dim)}
@@ -1936,6 +1937,7 @@ try{var _t=localStorage.getItem('theme');if(_t==='dark')document.documentElement
     <input type="file" id="tfile" accept="application/json" hidden>
     <dialog id="tauth" class="tx-dlg">
       <h3>登录 / 注册</h3>
+      <p class="tx-note">注册不要邮箱。和站长交流可加微信 eclectically。</p>
       <input id="tau" placeholder="用户名（3–20 位字母、数字、_ 或 -）" autocomplete="username">
       <input id="tap" type="password" placeholder="密码（至少 8 位）" autocomplete="current-password">
       <p id="taerr" class="tx-err"></p>
@@ -11239,7 +11241,7 @@ try{var _t=localStorage.getItem('theme');if(_t==='dark')document.documentElement
 
 <footer class="wrap">
   <span>数据来源：Apple iTunes Store API · Google Play。仅供研究参考。</span>
-  <span>生成于 2026-12-16 00:01 UTC</span>
+  <span>生成于 2026-12-16 01:48 UTC</span>
 </footer>
 
 <script>
